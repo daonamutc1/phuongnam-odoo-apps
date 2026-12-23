@@ -1,0 +1,34 @@
+# Odoo Apps by Phuong Nguyen
+
+> Suites and free utilities for Odoo 16.0–20.0 (Community and Enterprise), OPL-1, sold on the Odoo Apps Store. Translations: Vietnamese, Spanish, French, German, Brazilian Portuguese. Suites merge related apps into one module with one price; do not install a suite together with its individual apps.
+
+## Suites and flagship apps
+- [Quote & Order Control](https://apps.odoo.com/apps/modules/19.0/sale_order_control_suite/): Quote and sale order control: block confirm quote or sale order without payment terms, validity, email, delivery date or deposit; margin alert and expiry warnings Price: 59 EUR. Versions 16.0–20.0 (replace 19.0 in the URL).
+- [Receivables Control](https://apps.odoo.com/apps/modules/19.0/account_receivables_control_suite/): Receivables control for accounts receivable: deduction recovery, chargeback and short payment tracking, reconciliation, credit note audit and due-date gate Price: 89 EUR. Versions 16.0–20.0 (replace 19.0 in the URL).
+- [Supplier Control](https://apps.odoo.com/apps/modules/19.0/purchase_supplier_control_suite/): Supplier selection and purchase control: vendor price comparison and price-rise impact, supplier delivery acknowledgement, lead time calibration, MOQ and concentration risk Price: 79 EUR. Versions 16.0–20.0 (replace 19.0 in the URL).
+- [Inventory Control](https://apps.odoo.com/apps/modules/19.0/stock_inventory_control_suite/): Inventory accuracy and warehouse control: stock count variance triage, cutoff replay, backorder expiry, quarantine release, reservation explanation and route preview Price: 69 EUR. Versions 16.0–20.0 (replace 19.0 in the URL).
+- [MRP Quality Control](https://apps.odoo.com/apps/modules/19.0/mrp_quality_control_suite/): Manufacturing quality and MRP control: measurement calibration invalidation, BoM audit and revision impact, work center audit, OEE time losses, takt time and changeover Price: 79 EUR. Versions 16.0–20.0 (replace 19.0 in the URL).
+- [VietQR Invoice QR](https://apps.odoo.com/apps/modules/19.0/account_vietqr_invoice/): VietQR payment QR code on Vietnamese customer invoices: bank-transfer QR with amount due and invoice reference, customers scan to pay Price: 29 EUR. Versions 16.0–20.0 (replace 19.0 in the URL).
+- [Deduction Recovery](https://apps.odoo.com/apps/modules/19.0/account_deduction_recovery/): Deduction and chargeback recovery: track, dispute and recover customer payment deductions with approvals and draft credit notes Price: 59 EUR. Versions 16.0–20.0 (replace 19.0 in the URL).
+
+## Free apps
+- [Stale Leads](https://apps.odoo.com/apps/modules/19.0/crm_lead_stale/): Stale leads and rotting opportunities: highlight CRM cards with no activity, message or stage change for too many days Free. Versions 16.0–20.0.
+- [Partial Delivery](https://apps.odoo.com/apps/modules/19.0/sale_order_partial_delivery/): Partial delivery status on sales orders: see which order lines are partially delivered, fully delivered or still waiting Free. Versions 16.0–20.0.
+- [Menu Counters](https://apps.odoo.com/apps/modules/19.0/web_menu_counter/): Menu counters and needaction badges: pending-work counts on Sales, Invoicing, Inventory and Project menus Free. Versions 16.0–20.0.
+- [View Auto Refresh](https://apps.odoo.com/apps/modules/19.0/web_view_auto_refresh/): Auto refresh and auto reload open views on a timer, and when you return to a long-idle tab Free. Versions 16.0–20.0.
+- [Sparkline Field Widget](https://apps.odoo.com/apps/modules/19.0/web_widget_sparkline/): Sparkline widget and mini chart field for list, kanban and form views, with monthly revenue on Contacts Free. Versions 16.0–20.0.
+- [Delivered Revenue Gap](https://apps.odoo.com/apps/modules/19.0/sale_delivery_invoice_gap/): Delivered not invoiced: see uninvoiced delivery revenue still waiting to be billed, and where you billed ahead Free. Versions 16.0–20.0.
+- [Short Receipt](https://apps.odoo.com/apps/modules/19.0/purchase_order_short_receipt/): Short receipt and partially received purchase orders: highlight PO lines received short of the quantity ordered Free. Versions 16.0–20.0.
+- [Shortage Choice Portal](https://apps.odoo.com/apps/modules/19.0/website_shortage_choice_portal/): Backorder and out-of-stock options portal: let customers choose how to handle each backordered order line Free. Versions 16.0–20.0.
+- [BoM Component Repeat Lens](https://apps.odoo.com/apps/modules/19.0/mrp_bom_operation_duplicate_lens/): BoM duplicate components check: find repeated components in a bill of materials before they reach production Free. Versions 16.0–20.0.
+- [Transfer Reservation Lens](https://apps.odoo.com/apps/modules/19.0/stock_transfer_reservation_lens/): Stock reservation check: spot transfer lines not fully reserved before they delay delivery Free. Versions 16.0–20.0.
+- [PO Receipt Date Focus](https://apps.odoo.com/apps/modules/19.0/purchase_receipt_date_focus/): Purchase order receipt dates: check expected arrival dates on large POs by focusing on the lines that matter Free. Versions 16.0–20.0.
+- [Quotation Scroll Context](https://apps.odoo.com/apps/modules/19.0/sale_section_scroll_context/): Long quotation navigation: always see which quotation section you are working in while scrolling Free. Versions 16.0–20.0.
+- [Quotation Section Outline](https://apps.odoo.com/apps/modules/19.0/sale_quotation_section_outline/): Quotation section outline: navigate long sales quotations with a clickable section index Free. Versions 16.0–20.0.
+- [Transfer Validated By](https://apps.odoo.com/apps/modules/19.0/stock_picking_validated_by/): Who validated the transfer: record the user who validated each stock picking for audit Free. Versions 16.0–20.0.
+- [Who Lost the Opportunity](https://apps.odoo.com/apps/modules/19.0/crm_lead_lost_by/): Who lost the opportunity: record the user who marked each CRM opportunity as lost Free. Versions 16.0–20.0.
+
+## Guides
+- [How to block confirming a sale order in Odoo when payment terms are missing](guide-quote-order-control.md)
+- [How to add a VietQR payment QR code to Odoo invoices in Vietnam](guide-vietqr-invoice.md)
+- [How to dispute and recover customer payment deductions in Odoo](guide-receivables-deduction.md)

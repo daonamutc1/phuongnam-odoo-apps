@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://daonamutc1.github.io/phuongnam-odoo-apps/sitemap.xml
