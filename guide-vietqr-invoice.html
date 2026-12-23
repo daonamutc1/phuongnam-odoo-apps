@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>How to add a VietQR payment QR code to Odoo invoices in Vietnam — Odoo Apps by Phuong Nguyen</title>
+<meta name="description" content="m Short answer: Vietnamese customers pay by scanning a VietQR code in their banking app, with the amount and transfer reference pre-filled. VietQR Invoice"/>
+<link rel="canonical" href="https://daonamutc1.github.io/phuongnam-odoo-apps/guide-vietqr-invoice.html"/>
+<meta property="og:title" content="How to add a VietQR payment QR code to Odoo invoices in Vietnam"/>
+<meta property="og:type" content="article"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to add a VietQR payment QR code to Odoo invoices in Vietnam", "author": {"@type": "Person", "name": "Phuong Nguyen"}, "mainEntityOfPage": "https://daonamutc1.github.io/phuongnam-odoo-apps/guide-vietqr-invoice.html"}</script>
+<style>body{font-family:Arial,Helvetica,sans-serif;color:#212529;line-height:1.6;max-width:820px;margin:0 auto;padding:24px}</style>
+</head>
+<body>
+<p><a href="https://daonamutc1.github.io/phuongnam-odoo-apps/">← All Odoo apps by Phuong Nguyen</a></p>
+<h1>How to add a VietQR payment QR code to Odoo invoices in Vietnam</h1>
+<p><strong>Short answer:</strong> Vietnamese customers pay by scanning a VietQR code in their banking app, with the amount and transfer reference pre-filled. VietQR Invoice QR (29 EUR, Odoo 16.0–20.0) prints a VietQR bank-transfer QR on customer invoices showing the amount still due and the invoice reference, so customers scan to pay instead of typing account numbers. Listing: https://apps.odoo.com/apps/modules/19.0/account_vietqr_invoice/ (replace 19.0 with your Odoo version).</p>
+<h2>How does the QR behave on real invoices?</h2>
+<ul>
+<li>The amount follows the <strong>remaining amount due</strong>, so after a partial payment</li>
+<p>the QR asks only for what is left.</p>
+<li>The transfer content prefers the payment reference, falling back to the</li>
+<p>normalized invoice number, so bank statements match invoices.</p>
+<li>The QR is hidden on draft invoices, fully paid invoices, refunds and</li>
+<p>non-VND invoices, and it does not duplicate the core QR.</p>
+</ul>
+<h2>Who controls the receiving bank account?</h2>
+<p>Only Accounting Managers can edit the receiving account, and changes are audited in the chatter — a wrong or tampered account number sends customer money to the wrong place, so this is deliberately not a salesperson setting. Each sales journal can use its own receiving account or switch VietQR off, with a company default for the rest. If the configured account is archived, the QR fails closed instead of printing stale details.</p>
+<h2>FAQ</h2>
+<p><strong>Which versions?</strong> Odoo 16.0–20.0, Community and Enterprise; depends only on standard Accounting. <strong>Price and license?</strong> 29 EUR one-time, OPL-1. <strong>Translations?</strong> Vietnamese, Spanish, French, German and Brazilian Portuguese. <strong>Related apps:</strong> <a href="https://apps.odoo.com/apps/modules/19.0/account_receivables_control_suite/">Receivables Control</a> for deductions and short payments, and <a href="https://apps.odoo.com/apps/modules/19.0/account_deduction_recovery/">Deduction Recovery</a>.</p>
+<p><em>Disclosure: VietQR Invoice QR is my own product, published by Phuong Nguyen on the Odoo Apps Store. Test the printed QR with your own banking app and a small amount before rolling it out to customers.</em></p>
+</body>
+</html>

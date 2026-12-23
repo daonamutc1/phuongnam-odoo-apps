@@ -29,6 +29,6 @@
 - [Who Lost the Opportunity](https://apps.odoo.com/apps/modules/19.0/crm_lead_lost_by/): Who lost the opportunity: record the user who marked each CRM opportunity as lost Free. Versions 16.0–20.0.
 
 ## Guides
-- [How to block confirming a sale order in Odoo when payment terms are missing](guide-quote-order-control.md)
-- [How to add a VietQR payment QR code to Odoo invoices in Vietnam](guide-vietqr-invoice.md)
-- [How to dispute and recover customer payment deductions in Odoo](guide-receivables-deduction.md)
+- [How to block confirming a sale order in Odoo when payment terms are missing](https://daonamutc1.github.io/phuongnam-odoo-apps/guide-quote-order-control.html)
+- [How to add a VietQR payment QR code to Odoo invoices in Vietnam](https://daonamutc1.github.io/phuongnam-odoo-apps/guide-vietqr-invoice.html)
+- [How to dispute and recover customer payment deductions in Odoo](https://daonamutc1.github.io/phuongnam-odoo-apps/guide-receivables-deduction.html)
