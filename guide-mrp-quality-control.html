@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>How to handle out-of-calibration measurements and BoM revision impact in Odoo MRP — Odoo Apps by Phuong Nguyen</title>
+<meta name="description" content="Measurements taken while equipment is out of calibration, BoM revision changes without an impact view, and unquantified work center losses: MRP Quality Control (79 EUR, Odoo 16.0–20.0) is a manufacturing control audit pack on Community MRP."/>
+<link rel="canonical" href="https://daonamutc1.github.io/phuongnam-odoo-apps/guide-mrp-quality-control.html"/>
+<meta property="og:title" content="How to handle out-of-calibration measurements and BoM revision impact in Odoo MRP"/>
+<meta property="og:description" content="Review measurements made between the last passing equipment check and the hold, audit BoM variant coverage, see BoM revision impact on in-progress manufacturing orders, and quantify work center time losses, takt and changeover in Odoo."/>
+<meta property="og:url" content="https://daonamutc1.github.io/phuongnam-odoo-apps/guide-mrp-quality-control.html"/>
+<meta property="og:type" content="article"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to handle out-of-calibration measurements and BoM revision impact in Odoo MRP", "author": {"@type": "Person", "name": "Phuong Nguyen"}, "mainEntityOfPage": "https://daonamutc1.github.io/phuongnam-odoo-apps/guide-mrp-quality-control.html"}</script>
+<style>body{font-family:Arial,Helvetica,sans-serif;color:#212529;line-height:1.6;max-width:820px;margin:0 auto;padding:24px}</style>
+</head>
+<body>
+<p><a href="https://daonamutc1.github.io/phuongnam-odoo-apps/">← All Odoo apps by Phuong Nguyen</a></p>
+<h1>How to handle out-of-calibration measurements and BoM revision impact in Odoo MRP</h1>
+<p><strong>Short answer:</strong> Measurement calibration, bill of materials revisions and work center time losses decide whether production stays profitable, yet Odoo core tracks them only loosely. MRP Quality Control (79 EUR, Odoo 16.0–20.0) adds measurement calibration invalidation, BoM audit and revision impact, work center audit, OEE time losses, takt time and changeover tracking — a manufacturing control audit pack on Odoo Community MRP, without needing the Enterprise Quality app. Listing: <a href="https://apps.odoo.com/apps/modules/19.0/mrp_quality_control_suite/">https://apps.odoo.com/apps/modules/19.0/mrp_quality_control_suite/</a> (replace 19.0 with your Odoo version).</p>
+<h2>What goes wrong without it?</h2>
+<p>The factory cannot prove production quality and efficiency: measurements are taken while equipment is out of calibration, bills of materials miss variant coverage, work-center time is lost without a reason, BoM revision changes land without an impact view, and takt and changeover are not quantified.</p>
+<h2>What does the suite include?</h2>
+<p>Eight merged apps: <strong>Measurement Invalidation</strong> — when a measuring device is found out of calibration, review measurements made between the last passing equipment check and the hold, with retest evidence by lot, so quality decisions are not based on bad readings. <strong>BoM Variant Coverage</strong> — audit components, operations and by-products across variants of a shared bill of materials. <strong>BOM Revision Impact</strong> — see how switching to a revised bill of materials would affect a manufacturing order that is already in progress. <strong>Work Center Time Audit</strong> — review actual work center timers, overlaps and loss reasons on a timeline. <strong>Work Center Takt Pressure</strong> — identify which work centers cannot keep up with the takt time needed to hit your production target. <strong>Work Center Changeover</strong> — estimate the setup time you save on a work center by grouping orders of the same product family together. Plus two included bonus apps: <strong>BoM Component Repeat Lens</strong> (find repeated components in a bill of materials before they reach production) and <strong>MRP Shortage Focus</strong> (spot the components blocking a manufacturing order, not fully reserved). This is an MRP control and audit pack, not a QMS and not an ISO certification tool.</p>
+<h2>Suite or individual apps?</h2>
+<p>The suite merges the eight apps above into one module for 79 EUR; buying the included apps separately would cost 164 EUR. The individual apps remain available separately if you only need one of them. Do not install the suite together with its individual apps; the suite declares them as excluded and Odoo will refuse to install them side by side — uninstall the individual apps first if you move to the suite. It depends on standard MRP and mail only, so it runs on Community as well as Enterprise, with no paid dependency added to the price.</p>
+<h2>FAQ</h2>
+<p><strong>Which versions?</strong> Odoo 16.0, 17.0, 18.0, 19.0 and 20.0, Community and Enterprise. <strong>Price and license?</strong> 79 EUR, one-time Apps Store purchase under the OPL-1 license. <strong>Translations?</strong> Vietnamese, Spanish, French, German and Brazilian Portuguese. <strong>Free companion:</strong> <a href="https://apps.odoo.com/apps/modules/19.0/mrp_bom_operation_duplicate_lens/">BoM Component Repeat Lens</a> — find repeated components in a bill of materials before they reach production.</p>
+<p><em>Disclosure: MRP Quality Control is my own product, published by Phuong Nguyen on the Odoo Apps Store.</em></p>
+</body>
+</atem:invoke>
+</atem:function_calls>

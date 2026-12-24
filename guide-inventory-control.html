@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>How to triage stock count variances and release quarantined stock in Odoo — Odoo Apps by Phuong Nguyen</title>
+<meta name="description" content="Stock count variances, backorders, quarantine and reservation problems surface in Odoo core only after they hurt a delivery. Inventory Control (69 EUR, Odoo 16.0–20.0) adds count variance triage, cutoff replay, backorder expiry and quarantine release."/>
+<link rel="canonical" href="https://daonamutc1.github.io/phuongnam-odoo-apps/guide-inventory-control.html"/>
+<meta property="og:title" content="How to triage stock count variances and release quarantined stock in Odoo"/>
+<meta property="og:description" content="Focus recounts on the stock variances with the biggest financial impact, correct past counts by replaying moves, expire aged backorders, release quarantined stock against the demand gap and explain reservations in Odoo."/>
+<meta property="og:url" content="https://daonamutc1.github.io/phuongnam-odoo-apps/guide-inventory-control.html"/>
+<meta property="og:type" content="article"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to triage stock count variances and release quarantined stock in Odoo", "author": {"@type": "Person", "name": "Phuong Nguyen"}, "mainEntityOfPage": "https://daonamutc1.github.io/phuongnam-odoo-apps/guide-inventory-control.html"}</script>
+<style>body{font-family:Arial,Helvetica,sans-serif;color:#212529;line-height:1.6;max-width:820px;margin:0 auto;padding:24px}</style>
+</head>
+<body>
+<p><a href="https://daonamutc1.github.io/phuongnam-odoo-apps/">← All Odoo apps by Phuong Nguyen</a></p>
+<h1>How to triage stock count variances and release quarantined stock in Odoo</h1>
+<p><strong>Short answer:</strong> Stock counts, backorders, quarantine and reservation problems are visible in Odoo core only after they hurt a delivery. Inventory Control (69 EUR, Odoo 16.0–20.0) adds count variance triage, cutoff replay, backorder expiry, quarantine release, reservation explanation and route preview, so warehouse teams see why stock is stuck and what to fix first. Listing: <a href="https://apps.odoo.com/apps/modules/19.0/stock_inventory_control_suite/">https://apps.odoo.com/apps/modules/19.0/stock_inventory_control_suite/</a> (replace 19.0 with your Odoo version).</p>
+<h2>What goes wrong without it?</h2>
+<p>System stock does not match the shelf and good stock is held in the wrong place: count variances are recounted in the wrong order, counts taken in the past cannot be corrected, quarantined stock is released without knowing the demand gap, reservations are hard to explain and old backorders keep holding stock.</p>
+<h2>What does the suite include?</h2>
+<p>Eight merged apps: <strong>Count Variance Triage</strong> — focus recounts on the stock variances with the biggest financial impact instead of checking every difference. <strong>Count Cutoff Replay</strong> — correct a physical count taken in the past by replaying the stock moves made since, so you can reconcile with confidence. <strong>Quarantine Release</strong> — decide how much quarantined stock to release by seeing how much of the demand gap it would close. <strong>Backorder Auto Expire</strong> — cancel aged backorders after a configured number of days and free reserved stock (review that setting before enabling it). <strong>Stock Reservation Explain</strong> — explain lot reservation candidates and available quantities for an outbound move, so the team can see why a transfer line is not fully reserved instead of guessing which competing demand took the stock. <strong>Stock Route Preview</strong> — preview the stock rules Odoo selects for a product and destination without running procurement. Plus two included bonus apps: <strong>Transfer Reservation Lens</strong> (spot transfer lines not fully reserved before they delay delivery) and <strong>Transfer Validated By</strong> (record the user who validated each stock picking for audit). It works with standard transfers, counts and routes and adds triage and explanation on top; it does not change standard stock moves.</p>
+<h2>Suite or individual apps?</h2>
+<p>The suite merges the eight apps above into one module for 69 EUR; buying the included apps separately would cost 136 EUR. The individual apps remain available separately if you only need one of them. Do not install the suite together with its individual apps; the suite declares them as excluded and Odoo will refuse to install them side by side — uninstall the individual apps first if you move to the suite. Dependencies are standard Odoo apps only (stock, product_expiry, sale_stock, mail, stock_account) with no paid dependency added to the price.</p>
+<h2>FAQ</h2>
+<p><strong>Which versions?</strong> Odoo 16.0, 17.0, 18.0, 19.0 and 20.0, Community and Enterprise. <strong>Price and license?</strong> 69 EUR, one-time Apps Store purchase under the OPL-1 license. <strong>Translations?</strong> Vietnamese, Spanish, French, German and Brazilian Portuguese. <strong>Free companions:</strong> <a href="https://apps.odoo.com/apps/modules/19.0/sale_order_partial_delivery/">Partial Delivery</a>, <a href="https://apps.odoo.com/apps/modules/19.0/stock_transfer_reservation_lens/">Transfer Reservation Lens</a> and <a href="https://apps.odoo.com/apps/modules/19.0/stock_picking_validated_by/">Transfer Validated By</a>.</p>
+<p><em>Disclosure: Inventory Control is my own product, published by Phuong Nguyen on the Odoo Apps Store.</em></p>
+</body>
+</html>
