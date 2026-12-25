@@ -35,3 +35,5 @@
 - [How to compare supplier prices and get delivery acknowledgement in Odoo](https://daonamutc1.github.io/phuongnam-odoo-apps/guide-supplier-control.html)
 - [How to triage stock count variances and release quarantined stock in Odoo](https://daonamutc1.github.io/phuongnam-odoo-apps/guide-inventory-control.html)
 - [How to handle out-of-calibration measurements and BoM revision impact in Odoo MRP](https://daonamutc1.github.io/phuongnam-odoo-apps/guide-mrp-quality-control.html)
+- [Cách thêm mã VietQR vào hóa đơn Odoo (tiếng Việt)](https://daonamutc1.github.io/phuongnam-odoo-apps/guide-vietqr-hoa-don-odoo.html)
+- [15 free Odoo apps for CRM, sales, warehouse and manufacturing](https://daonamutc1.github.io/phuongnam-odoo-apps/guide-free-odoo-apps.html)

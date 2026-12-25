@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Cách thêm mã VietQR vào hóa đơn Odoo để khách quét thanh toán — Odoo Apps by Phuong Nguyen</title>
+<meta name="description" content="Thêm mã QR VietQR chuyển khoản ngân hàng vào hóa đơn khách hàng trên Odoo: số tiền còn phải trả và nội dung chuyển khoản điền sẵn, khách mở app ngân hàng quét là trả. VietQR Invoice QR, 29 EUR, Odoo 16.0-20.0."/>
+<link rel="canonical" href="https://daonamutc1.github.io/phuongnam-odoo-apps/guide-vietqr-hoa-don-odoo.html"/>
+<link rel="alternate" hreflang="en" href="https://daonamutc1.github.io/phuongnam-odoo-apps/guide-vietqr-invoice.html"/>
+<meta property="og:title" content="Cách thêm mã VietQR vào hóa đơn Odoo để khách quét thanh toán"/>
+<meta property="og:type" content="article"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Cách thêm mã VietQR vào hóa đơn Odoo để khách quét thanh toán", "inLanguage": "vi", "author": {"@type": "Person", "name": "Phuong Nguyen"}, "mainEntityOfPage": "https://daonamutc1.github.io/phuongnam-odoo-apps/guide-vietqr-hoa-don-odoo.html"}</script>
+<style>body{font-family:Arial,Helvetica,sans-serif;color:#212529;line-height:1.6;max-width:820px;margin:0 auto;padding:24px}</style>
+</head>
+<body>
+<p><a href="https://daonamutc1.github.io/phuongnam-odoo-apps/">← Tất cả app Odoo của Phuong Nguyen</a> · <a href="guide-vietqr-invoice.html">English version</a></p>
+<h1>Cách thêm mã VietQR vào hóa đơn Odoo để khách quét thanh toán</h1>
+<p><strong>Trả lời ngắn:</strong> Khách Việt Nam quen mở app ngân hàng quét mã VietQR, số tiền và nội dung chuyển khoản đã điền sẵn, thay vì gõ tay số tài khoản. Module <a href="https://apps.odoo.com/apps/modules/19.0/account_vietqr_invoice/">VietQR Invoice QR</a> (29 EUR, Odoo 16.0–20.0) in mã QR chuyển khoản VietQR lên hóa đơn khách hàng, hiển thị số tiền còn phải trả và mã tham chiếu hóa đơn, khách quét là thanh toán. Thay 19.0 trong link bằng phiên bản Odoo của bạn.</p>
+<h2>Mã QR hoạt động thế nào trên hóa đơn thật?</h2>
+<ul>
+<li>Số tiền theo <strong>số còn phải trả</strong>: khách đã trả một phần thì QR chỉ xin phần còn lại.</li>
+<li>Nội dung chuyển khoản ưu tiên mã tham chiếu thanh toán, không có thì dùng số hóa đơn đã chuẩn hóa, để đối chiếu sao kê khớp hóa đơn.</li>
+<li>QR ẩn trên hóa đơn nháp, hóa đơn đã trả hết, hóa đơn hoàn tiền và hóa đơn không phải VND, và không trùng với QR có sẵn của Odoo.</li>
+</ul>
+<h2>Ai được sửa tài khoản ngân hàng nhận tiền?</h2>
+<p>Chỉ quản lý kế toán (Accounting Manager) mới sửa được tài khoản nhận, và mọi thay đổi đều ghi lại trong chatter — sai một số tài khoản là tiền khách đi sai chỗ, nên đây cố ý không phải cài đặt cho nhân viên bán hàng. Mỗi sổ nhật ký bán hàng có thể dùng tài khoản nhận riêng hoặc tắt VietQR, phần còn lại dùng mặc định của công ty. Nếu tài khoản đã cấu hình bị lưu trữ, QR tự ẩn thay vì in thông tin cũ.</p>
+<h2>Giới hạn cần biết trước khi mua</h2>
+<p>Module chỉ in mã QR thanh toán; nó <strong>không</strong> xác nhận tiền đã về và không tự đối soát/gạch nợ. Nếu bạn cần tự động gạch nợ khi tiền về, bạn cần thêm dịch vụ thông báo biến động số dư của ngân hàng hoặc cổng thanh toán — đó là bài toán khác, đừng mua module này vì kỳ vọng đó.</p>
+<h2>Câu hỏi thường gặp</h2>
+<p><strong>Phiên bản nào?</strong> Odoo 16.0–20.0, Community và Enterprise; chỉ phụ thuộc module Kế toán (account) tiêu chuẩn. <strong>Giá và giấy phép?</strong> 29 EUR một lần, OPL-1. <strong>Ngôn ngữ?</strong> Tiếng Việt, Anh, Tây Ban Nha, Pháp, Đức và Bồ Đào Nha Brazil. <strong>App liên quan:</strong> <a href="https://apps.odoo.com/apps/modules/19.0/account_receivables_control_suite/">Receivables Control</a> cho khấu trừ và thanh toán thiếu, <a href="https://apps.odoo.com/apps/modules/19.0/account_deduction_recovery/">Deduction Recovery</a> cho tranh chấp khấu trừ.</p>
+<p><em>Minh bạch: VietQR Invoice QR là sản phẩm của chính tôi, Phuong Nguyen, trên Odoo Apps Store. Hãy quét thử mã QR đã in bằng app ngân hàng của bạn với số tiền nhỏ trước khi gửi cho khách.</em></p>
+</body>
+</html>
